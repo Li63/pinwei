@@ -1,0 +1,15 @@
+# Keep footage, messages, credentials and work files outside this public tree.
+*
+!*/
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/skills/pinwei/SKILL.md
+!/skills/pinwei/agents/openai.yaml
+!/skills/pinwei/references/*.md
+!/skills/pinwei/references/cases/*.md
+!/reviews/*.md
+**/private/
+**/raw/
+**/drafts/
+**/.*/
