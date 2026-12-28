@@ -1,0 +1,4 @@
+interface:
+  display_name: "品味 · 先看再剪"
+  short_description: "从观众的第一反应找到值得保留的一秒，把看片分歧变成具体剪法"
+  default_prompt: "用 $pinwei 先看这段视频，告诉我哪一刻想继续看、哪一刻想划走，最值得保留和最该改的各是什么。"
