@@ -1,4 +1,4 @@
 interface:
-  display_name: "品味 · 先看再剪"
-  short_description: "从观众的第一反应找到值得保留的一秒，把看片分歧变成具体剪法"
-  default_prompt: "用 $pinwei 先看这段视频，告诉我哪一刻想继续看、哪一刻想划走，最值得保留和最该改的各是什么。"
+  display_name: "品味 · 短视频文案"
+  short_description: "从观众心里那句话出发，写出有细节、念得顺的抖音口播稿"
+  default_prompt: "用 $pinwei 根据我给的素材写一条抖音口播文案。给了原稿就帮我改，保留我的语气和事实。直接给我能念的正文。"
